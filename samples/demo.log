@@ -1,0 +1,12 @@
+[2026-10-19T10:00:00.000000+02:00] app.INFO: Application started. {"environment":"dev"} {"request_id":"demo-001"}
+[2026-10-19T10:00:01.000000+02:00] app.DEBUG: Loaded configuration. [] {"request_id":"demo-001"}
+[2026-10-19T10:00:02.000000+02:00] doctrine.INFO: Connected to the database. {"driver":"pdo_pgsql"} {"request_id":"demo-001"}
+[2026-10-19T10:00:03.000000+02:00] app.NOTICE: Cache is empty. {"pool":"orders"} {"request_id":"demo-001"}
+[2026-10-19T10:00:04.000000+02:00] request.INFO: Matched route "orders_list". {"method":"GET","path":"/orders"} {"request_id":"demo-001"}
+[2026-10-19T10:00:05.000000+02:00] doctrine.WARNING: Slow query. {"duration_ms":850,"sql":"SELECT id FROM orders"} {"request_id":"demo-001"}
+[2026-10-19T10:00:06.000000+02:00] app.INFO: Returned orders. {"count":12} {"request_id":"demo-001"}
+[2026-10-19T10:00:07.000000+02:00] app.ERROR: Payment failed. {"exception":{"class":"RuntimeException","message":"Payment service unavailable."}} {"request_id":"demo-001"}
+[2026-10-19T10:00:08.000000+02:00] app.INFO: Scheduled payment retry. {"order_id":42,"attempt":2} {"request_id":"demo-001"}
+[2026-10-19T10:00:09.000000+02:00] doctrine.DEBUG: Released database connection. [] {"request_id":"demo-001"}
+[2026-10-19T10:00:10.000000+02:00] request.INFO: Request completed. {"status_code":200} {"request_id":"demo-001"}
+[2026-10-19T10:00:11.000000+02:00] app.INFO: Application stopped. [] {"request_id":"demo-001"}
